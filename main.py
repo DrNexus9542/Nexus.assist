@@ -124,9 +124,7 @@ def interpreter_commande(text_user: str) -> str:
                 "temperature": 0.0
             },
         )
-        #print(response)
         content = response["message"]["content"].strip()
-        #print(content)
         data = json.loads(content)
         return data.get("instruction", "inconnu")
 
